@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Assignment1" parent="Base.Theme.Assignment1">
+        <!-- Dark theme specific overrides -->
+    </style>
+</resources>
